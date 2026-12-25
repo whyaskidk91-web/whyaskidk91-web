@@ -25,5 +25,6 @@ Ground-up engineering and first-principles reasoning. If I can't explain a mecha
 GitHub and gmail is the fastest way to reach me.
 
 My mails:
-whyaskidk91@gmail.com
-3v4n3sc3nc3.research@gmail.com
+
+- whyaskidk91@gmail.com
+- 3v4n3sc3nc3.research@gmail.com
