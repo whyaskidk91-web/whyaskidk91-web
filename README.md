@@ -21,4 +21,9 @@ Ground-up engineering and first-principles reasoning. If I can't explain a mecha
 ## Contact
 
 **ORCID:** [0009-0004-2806-5583](https://orcid.org/0009-0004-2806-5583)
+
 GitHub and gmail is the fastest way to reach me.
+
+My mails:
+whyaskidk91@gmail.com
+3v4n3sc3nc3.research@gmail.com
